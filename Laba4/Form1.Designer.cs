@@ -39,7 +39,7 @@ partial class Form1
         button1.Name = "button1";
         button1.Size = new Size(200, 55);
         button1.TabIndex = 0;
-        button1.Text = "Сменить фон";
+        button1.Text = "Сменить фон формы";
         button1.UseVisualStyleBackColor = true;
         button1.Click += button1_Click;
         // 
